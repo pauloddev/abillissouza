@@ -90,3 +90,15 @@ main{padding-bottom:96px}
 .horas li{display:flex;justify-content:space-between;gap:10px;padding:11px 12px;font-weight:600;border-radius:10px}
 .horas li+li{border-top:1px solid rgba(209,77,100,.16)}
 .horas li.hoje{background:#fbdde3;color:#8f2540}
+
+/* agendamento */
+.agenda{text-align:left}
+.agenda label{display:grid;gap:6px;font:600 11px 'Cinzel',serif;letter-spacing:1.5px;text-transform:uppercase;color:var(--gt)}
+.agenda input,.agenda select{width:100%;min-width:0;height:52px;padding:0 14px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);font:600 17px 'Cormorant Garamond',serif;letter-spacing:0;text-transform:none;-webkit-appearance:none;appearance:none}
+.agenda select{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23a5324c' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center}
+.agenda input:focus,.agenda select:focus{outline:2px solid var(--gt);outline-offset:1px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.agenda .btn{width:100%;cursor:pointer;font-family:'Cinzel',serif}
+.agenda .nota{font-size:16px;font-style:italic;text-align:center}
+.agenda p{text-align:center}
+.agenda .erro{color:#a33;font-weight:600}
